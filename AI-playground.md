@@ -1,4 +1,3 @@
-# AI_playground
 Welcome to the AI-playground made at DTU for introductory courses and projects in Artificial Intelligence and Machine Learning. The repository contains a set of demos for teaching and introducing students to advanced AI-models with few prerequisites.  
 
 ### Wiki Contents
