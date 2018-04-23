@@ -24,21 +24,3 @@ To run a script in a terminal on **Linux** type:
 ``` 
 PYTHONPATH=. python src/image/video/snapshot.py
 ``` 
-
-
-### Repository Structure
-The main structure of the repository is:
-```
-AI_playground/
-    documentation/
-        installation    <- Toolbox installation instructions 
-
-    notebooks/          <- Interactive notebooks for teaching and showing.
-        figures/        
-        
-    src/                <- Content of main code and tools.
-        real_time/      <- Generic tools for running real-time systems.
-        image/  
-        text/
-        audio/
-```
