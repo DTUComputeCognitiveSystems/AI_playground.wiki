@@ -1,4 +1,3 @@
-# Basic Usage
 The AI-playground contains some source files, many of which can be independently run for testing and using specific tools, as well as notebooks that were designed for teaching with an emphasis on easy usage and a set of learning objectives.
 
 ### Running a Notebook
