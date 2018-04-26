@@ -39,12 +39,20 @@ In a command prompt type in the following commands:
 
 * **Tensorflow**
 	* Only CPU version: `pip install tensorflow` 
-	* If you have a nvidia-gpu in your laptop: `pip install tensorflow-gpu`
+	* If you have a nvidia-gpu in your laptop: `pip install tensorflow-gpu`. This also requires you to have a recent version of CUDA Toolkit, cuDNN and nvidia driver installed. Please see [tensorflow install instructions](https://www.tensorflow.org/install/) for more info.
 * **Keras**
 	* `pip install keras`
 * **OpenCV**
 	* `pip install opencv` for linux and mac users
 	* `conda install -c menpo opencv` for windows users
+
+To test out if everything is installed correctly, open a python console (type `python` in the command promt`) and type hereafter the following commands
+
+```
+import tensorflow
+import keras
+import cv2
+```
 
 # Installing AI-Playground
 
@@ -61,4 +69,5 @@ You can download the software by
 
 ### The hacker way
 Open a command prompt in a folder of your choice and type in the following command
+
 `git clone https://github.com/DTUComputeCognitiveSystems/AI_playground`
