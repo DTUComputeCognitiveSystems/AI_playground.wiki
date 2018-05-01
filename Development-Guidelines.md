@@ -23,6 +23,8 @@ All source files should follow the following design guidelines:
 
 1. All classes and functions follow the general structure of the existing repository and have useful documentation strings. The doc-strings can follow the [PEP257 Docstring Conventions](https://www.python.org/dev/peps/pep-0257/) or the styles of the used IDE, but should be easily readable by other developers.
 
+1. Make doc-strings for your classes and methods, but avoid doc-string for files. Eg. do not specify author, python-path, encoding, creation date (we use VS) and other fun stuff at the top of the files. 
+
 1. All imports at top of files and [no starred imports](https://stackoverflow.com/questions/2386714/why-is-import-bad).
 
 1. When working with paths, use `Path`-object from `pathlib`. All path-operations can be handled in an object-oriented manner and integrates with all operating systems.  
