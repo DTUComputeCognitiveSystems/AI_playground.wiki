@@ -23,7 +23,7 @@ All source files should follow the following design guidelines:
 
 1. All classes and functions follow the general structure of the existing repository and have useful documentation strings. The doc-strings can follow the [PEP257 Docstring Conventions](https://www.python.org/dev/peps/pep-0257/) or the styles of the used IDE, but should be easily readable by other developers.
 
-1. All imports at top of files and no [starred imports](https://stackoverflow.com/questions/2386714/why-is-import-bad).
+1. All imports at top of files and [no starred imports](https://stackoverflow.com/questions/2386714/why-is-import-bad).
 
 1. When working with paths, use `Path`-object from `pathlib`. All path-operations can be handled in an object-oriented manner and integrates with all operating systems.  
    Runnable example:
@@ -69,6 +69,16 @@ if __name__ == "__main__":  # This is the script-part of the file.
 ## Notebooks
 Notebooks should in general be very simple to use and require basically no knowledge of programming. We expect students to be in programming courses in parallel with working with the notebooks.  
 We therefore encourage encapsulation of notebook-related code into files stored in `AI_playground/notebooks/src/` and the usage of [IPython Widgets](https://ipywidgets.readthedocs.io) for interacting with the tools.
+
+#### Guidelines
+1. **Imports**
+   - You may need to move up a directory or add a path the the PATH-variable to import correctly.  
+     Look at the existing notebooks for solutions.
+   - Keep all import at the very top
+   - [No starred imports](https://stackoverflow.com/questions/2386714/why-is-import-bad)
+   - Jupyter does not look for unused variables and imports, so make sure to check whether all imports are used.  
+     You can download you notebooks as a Python-file (`File -> Download as -> Python (.py)`) if you want to check unused parts in an IDE.  
+     Remove unused parts, as they slow down the notebooks.  
 
 #### Committing Notebooks
 **Do not** commit with outputs when committing notebooks.  
