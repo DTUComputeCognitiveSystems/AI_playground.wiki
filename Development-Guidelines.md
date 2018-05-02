@@ -93,19 +93,14 @@ If a notebooks is committed with outputs, then other developers may have to merg
 The main structure of the repository is:
 ```
 AI_playground/
-    documentation/
-        installation    <- Toolbox installation instructions.
-
-    notebooks/          <- Interactive notebooks for teaching and showing.
-        figures/        <- Figures for notebooks.
-        src/            <- Source files only made for the notebooks.
+   notebooks/         <- Interactive notebooks for teaching and showing.
+      exercises/      <- Notebooks with exercises for understanding AI.
+      experiments/    <- Notebooks with interactive experiments for training and using AI.
+      src/            <- Source files only made for the notebooks.
         
-    src/                <- Content of main code and tools.
-        real_time/      <- Generic tools for running real-time systems.
-        image/  
-        text/
-        audio/
+   src/               <- Content of main code and tools.
+      real_time/      <- Generic tools for running real-time systems.
+      image/          <- Tools for images and video.
+      text/           <- Tools for textual data.
+      audio/          <- Tools for audio.
 ```
-
- 
-
