@@ -1,8 +1,8 @@
-The AI-playground contains some source files, many of which can be independently run for testing and using specific tools, as well as notebooks that were designed for teaching with an emphasis on easy usage and a set of learning objectives.
+The AI-playground contains some source files, many of which can be independently run for testing and using specific tools, as well as notebooks that were designed for teaching with an emphasis on easy usage and a set of learning objectives.  
 
-### Running a Notebook
-For running notebooks we recommend installing the [Anaconda distribution of Python](https://www.anaconda.com/download).  
+Before running the software you may want to take a look at our [installation guide.](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Installation)
 
+### Running a Notebook   
 After installing follow these steps:
 1. Open Jupyter Notebook or JupyterLab either from a terminal or with the launcher that came with Anaconda.
 2. Navigate in Jupyter to the repository and into the notebooks directory: `AI_playground/notebooks`.
