@@ -14,5 +14,6 @@ AI_playground/
       image/          <- Tools for images and video.
       text/           <- Tools for textual data.
       audio/          <- Tools for audio.
+      rl/             <- Tools for reinforcement learning.
       utility/        <- Generic tools that belong nowhere.
 ```
