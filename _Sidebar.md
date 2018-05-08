@@ -3,6 +3,7 @@
 1. [Installation Guide](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Installation-Guide)
 1. [Development Guide](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development-Guide)
    * [Principles](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development:-Principles)
+   * [Repository Structure](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development:-Repository-Structure)
    * [Source Files](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development:-Source-Files)
    * [Notebooks](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development:-Notebooks)
    * [Real Time Systems](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development:-Real-Time)
