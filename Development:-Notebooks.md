@@ -11,8 +11,7 @@ We therefore encourage encapsulation of notebook-related code into files stored 
      You can download you notebooks as a Python-file (`File -> Download as -> Python (.py)`) if you want to check unused parts in an IDE.  
      Remove unused parts, as they slow down the notebooks.  
 
-#### Committing Notebooks
-**Do not** commit with outputs when committing notebooks.  
-In Jupyter, select `Cell -> All Outputs -> Clear` before committing.  
-
-If a notebooks is committed with outputs, then other developers may have to merge VERY large files with little and possibly no code-difference, but simple different outputs. 
+1. **Committing Notebooks**  
+   * **Do not** commit notebooks with outputs.  
+     In Jupyter, select `Cell -> All Outputs -> Clear` before committing.  
+   * If a notebooks is committed with outputs, then other developers may have to merge VERY large files with little and possibly no code-difference, only different outputs. 
