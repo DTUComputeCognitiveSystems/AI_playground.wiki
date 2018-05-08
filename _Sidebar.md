@@ -1,0 +1,6 @@
+* [Home](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki)
+1. [Basic Usage](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Basic-Usage)
+1. [Installation Guide](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Installation)
+1. [Development Guide](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development-Guidelines)
+   * [Principles](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Principles)
+   * [Real Time Systems](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Real-time-Systems)
