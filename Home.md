@@ -3,7 +3,7 @@ Welcome to the AI-playground made at DTU for introductory courses and projects i
 ### Wiki Contents
 1. [Basic Usage](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Basic-Usage)  
    Explains how to run code and teaching notebooks from the repository.
-2. [Development Guidelines](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development-Guidelines)  
-   Contains a description of how to design new ideas for the project.
-3. [Installation instructions](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Installation)
+3. [Installation Guide](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Installation)  
    Instructions on how to setup anaconda and the necessary python packages for running the toolbox
+2. [Development Guide](https://github.com/DTUComputeCognitiveSystems/AI_playground/wiki/Development-Guidelines)  
+   Contains a description of how to design new ideas for the project.
