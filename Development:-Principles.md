@@ -16,6 +16,6 @@ including commercial use.
    The examples and tools should therefore stride toward being fast enough for interacting with real time needs, while including tools for gathering data from useful sensors and inputs.
 
 Additional thought:
-- **Matplotlib**  
-   We have decided to stay with Matplotlib even for purposes at the edge of Matploltib's capabilities (Matplotlib is for example not ideal for viewing videos).  
-   This is because we expect students to learn Matplotlib at an early stage allowing them to understand, use and develop the tools as quickly as possible. 
+- **Plotting**  
+   We have decided to stay with Matplotlib even for purposes at the edge of Matploltib's capabilities (Matplotlib is for example not ideal for viewing videos). This is because we expect students to learn Matplotlib at an early stage allowing them to understand, use and develop the tools as quickly as possible.  
+   We also use Bokeh and other open-source systems for plotting and may switch more heavily to these in the future.
