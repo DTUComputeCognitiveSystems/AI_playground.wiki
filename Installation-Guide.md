@@ -35,24 +35,9 @@ Follow the instructions in the anaconda user guide:
 * [linux](https://conda.io/docs/user-guide/install/linux.html)
 
 ### Python packages
-In a command prompt type in the following commands:
+In an Anaconda prompt type in the following command to install additional required packages:
+conda install gitpython opencv keras tensorflow
 
-* **Tensorflow**
-	* Only CPU version: `pip install tensorflow` 
-	* If you have a nvidia-gpu in your laptop: `pip install tensorflow-gpu`. This also requires you to have a recent version of CUDA Toolkit, cuDNN and nvidia driver installed. Please see [tensorflow install instructions](https://www.tensorflow.org/install/) for more info.
-* **Keras**
-	* `pip install keras`
-* **OpenCV**
-	* `pip install opencv` for linux and mac users
-	* `conda install -c menpo opencv` for windows users
-
-To test out if everything is installed correctly, open a python console (type `python` in the command promt`) and type hereafter the following commands
-
-```
-import tensorflow
-import keras
-import cv2
-```
 
 # Installing AI-Playground
 
