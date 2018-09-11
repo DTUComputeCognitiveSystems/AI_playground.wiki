@@ -40,5 +40,6 @@ In an Anaconda prompt type in the following command to install additional requir
 
 
 # Installing AI-Playground
-In an Anaconda prompt, run 
+In an Anaconda prompt, run
+ 
 `git clone https://github.com/DTUComputeCognitiveSystems/AI_playground`
