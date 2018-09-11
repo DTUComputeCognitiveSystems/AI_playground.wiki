@@ -36,23 +36,8 @@ Follow the instructions in the anaconda user guide:
 
 ### Python packages
 In an Anaconda prompt type in the following command to install additional required packages:
-conda install gitpython opencv keras tensorflow
+`conda install git gitpython opencv keras tensorflow`
 
 
 # Installing AI-Playground
-
-### The simple version
-You can download the software by
-
-- Go to [AI-playground](https://github.com/DTUComputeCognitiveSystems/AI_playground).
-- Click "Clone or download" (green button).
-- Click "Download ZIP".
-- Unzip the file by
-	- `unzip AI_playground-master.zip` in the downloads directory on Linux.
-	- Right click on the zip file and select unzip in Windows.
-- Move the new directory to wherever you want to keep your work (you will be changing these files as exercises, so make sure to keep them somewhere).
-
-### The hacker way
-Open a command prompt in a folder of your choice and type in the following command
-
-`git clone https://github.com/DTUComputeCognitiveSystems/AI_playground`
+In an Anaconda prompt, run `git clone https://github.com/DTUComputeCognitiveSystems/AI_playground`
